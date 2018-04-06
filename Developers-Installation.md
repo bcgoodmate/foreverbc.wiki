@@ -12,7 +12,7 @@
 4. terminal: git checkout development  - we need to make sure we are working on a development branch.
 5. Done. for other git commands check this [gist](https://gist.github.com/tidalgo22/76e6dc503c5ead150eede67ab72b5be0)
 
-# Installation Process
+# Installation Guide
 1. Terminal: composer install
 2. Terminal: npm install
 3. Terminal: php artisan key:generate
