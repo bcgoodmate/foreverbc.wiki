@@ -25,6 +25,6 @@
 1. Download [Xampp](https://www.apachefriends.org/index.html) with php 7+.
 2. Follow the installation instruction.
 3. Run Xampp and run MySQL and Apache if you encounter issue running the apache that would probably a port issue.
-   Other application might be using the port like "skype" which is common once. We just need to listen to another port.
+   Other application might be using the port like "skype" which is common. We just need to listen to another port.
 
 
