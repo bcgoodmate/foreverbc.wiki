@@ -1,11 +1,11 @@
-## Requirements
+### Requirements
 1. Composer
 2. NPM
 3. PHP 7+
 4. LARAVEL Familiarity
 5. MySQL
 
-# Setup Local Apache Development for Windows using Xampp
+### Setup Local Apache Development for Windows using Xampp
 1. Download [Xampp](https://www.apachefriends.org/index.html) with php 7+.
 2. Follow the installation instruction.
 3. Run Xampp and run MySQL and Apache if you encounter issue running the apache that would probably a port issue.
