@@ -1,4 +1,4 @@
-# Requirements
+## Requirements
 1. Composer
 2. NPM
 3. PHP 7+
