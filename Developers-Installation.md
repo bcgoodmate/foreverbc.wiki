@@ -1,9 +1,10 @@
 ### Requirements
 1. Composer
 2. Node.js to install NPM
-3. PHP 7+
-4. LARAVEL Familiarity
-5. MySQL
+3. Git
+4. PHP 7+
+5. LARAVEL Familiarity
+6. MySQL
 
 ### Setup Local Apache Development for Windows using Xampp
 1. Download [Xampp](https://www.apachefriends.org/index.html) with php 7+.
