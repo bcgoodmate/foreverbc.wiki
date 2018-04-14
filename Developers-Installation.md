@@ -22,9 +22,9 @@
 ### Installation Guide
 1. Terminal: `composer install`
 2. Terminal: `npm install`
-3. Terminal: `php artisan key:generate`
-4. Create a .env file base on the .env.example file manually by running: `cp .env.example .env`
-5. Configure the .env file make sure the database properties value are right.
+3. Create a .env file base on the .env.example file manually by running: `cp .env.example .env`
+4. Configure the .env file make sure the database properties value are right.
+5. Terminal: `php artisan key:generate`
 6. Terminal: `php artisan migrate`
 7. Done.
 
