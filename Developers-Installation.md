@@ -40,7 +40,7 @@
 6. Terminal: `php artisan migrate`
 7. Done.
 
-## Bug Installation Fixes
-1. mysqli_real_connect(): (HY000/1045): Access denied for user 'pma'@'localhost' (using password: NO)
+#### Bug Installation Fixes
+Issue: http://localhost/phpmyadmin mysqli_real_connect(): (HY000/1045): Access denied for user 'pma'@'localhost' (using password: NO)
 
 Solution: Open file "C:\xampp\phpMyAdmin\config.inc.php" and change host entry 127.0.0.1 to localhost or even the IP address of the server.
