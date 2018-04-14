@@ -14,7 +14,7 @@
 
 ### Cloning Forever BC repository
 1. Make sure you have git installed in your system.
-2. go to the Xampp folder locate htdocs folder and run a terminal on that folder.
+2. go to the Xampp folder locate htdocs folder `C:/xampp/htdocs/laravel` and run a terminal on that folder.
 3. terminal: git clone https://github.com/bcgoodmate/foreverbc.git.
 4. terminal: git checkout development  - we need to make sure we are working on a development branch.
 5. Done. For other git commands check this [gist](https://gist.github.com/tidalgo22/76e6dc503c5ead150eede67ab72b5be0)
