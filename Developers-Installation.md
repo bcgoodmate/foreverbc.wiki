@@ -35,6 +35,14 @@
 1. Terminal: `composer install`
 2. Terminal: `npm install`
 3. Create a .env file base on the .env.example file manually by running: `cp .env.example .env`
+```
+DB_CONNECTION=mysql
+DB_HOST=localhost
+DB_PORT=3306
+DB_DATABASE=egigmo
+DB_USERNAME=root
+DB_PASSWORD=
+```
 4. Configure the .env file make sure the database properties value are right.
 5. Terminal: `php artisan key:generate`
 6. Terminal: `php artisan migrate`
