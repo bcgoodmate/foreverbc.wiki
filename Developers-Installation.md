@@ -5,6 +5,7 @@
 4. PHP 7+
 5. LARAVEL Familiarity
 6. MySQL
+7. phpStorm (optional)
 
 ### Setup Local Apache Development for Windows using Xampp
 1. Download [Xampp](https://www.apachefriends.org/index.html) with php 7+.
