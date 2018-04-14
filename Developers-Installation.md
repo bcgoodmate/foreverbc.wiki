@@ -42,4 +42,5 @@
 
 ## Bug Installation Fixes
 1. mysqli_real_connect(): (HY000/1045): Access denied for user 'pma'@'localhost' (using password: NO)
-Solution: Consider changing host entry 127.0.0.1 to localhost or even the IP address of the server.
+
+Solution: Open file "C:\xampp\phpMyAdmin\config.inc.php" and change host entry 127.0.0.1 to localhost or even the IP address of the server.
