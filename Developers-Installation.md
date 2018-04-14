@@ -19,9 +19,9 @@
 4. terminal: git checkout development  - we need to make sure we are working on a development branch.
 5. Done. For other git commands check this [gist](https://gist.github.com/tidalgo22/76e6dc503c5ead150eede67ab72b5be0)
 
-Set-up local virtual host
-- Open XAMPP Control Panel then click Apache > Config > Apache (httpd.conf) and add `Listen 81`
-- Go to C:\xampp\apache\conf\extra then open file "httpd-vhosts.conf" and add code
+### Set-up local virtual host
+1. Open XAMPP Control Panel then click Apache > Config > Apache (httpd.conf) and add `Listen 81`
+2. Go to C:\xampp\apache\conf\extra then open file "httpd-vhosts.conf" and add code
 
 `<VirtualHost *:81>`
     `ServerAdmin webmaster@dummy-host2.example.com`
