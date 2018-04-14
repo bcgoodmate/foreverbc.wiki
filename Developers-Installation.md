@@ -23,11 +23,13 @@
 1. Open XAMPP Control Panel then click Apache > Config > Apache (httpd.conf) and add `Listen 81`
 2. Go to C:\xampp\apache\conf\extra then open file "httpd-vhosts.conf" and add code
 
-`<VirtualHost *:81>`
-    `ServerAdmin webmaster@dummy-host2.example.com`
-    `DocumentRoot "C:/xampp/htdocs/laravel/foreverbc/public/"`
-	`ServerName dummy-host2.example.com`
-`</VirtualHost>`
+```
+<VirtualHost *:81>
+    ServerAdmin webmaster@dummy-host2.example.com
+    DocumentRoot "C:/xampp/htdocs/laravel/foreverbc/public/"
+	ServerName dummy-host2.example.com
+</VirtualHost>
+```
 
 ### Installation Guide
 1. Terminal: `composer install`
