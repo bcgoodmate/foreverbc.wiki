@@ -1,6 +1,6 @@
 ### Requirements
 1. Composer
-2. NPM
+2. NPM (node.js)
 3. PHP 7+
 4. LARAVEL Familiarity
 5. MySQL
