@@ -46,7 +46,7 @@ DB_PASSWORD=
 ```
 4. Configure the .env file make sure the database properties value are right.
 5. Terminal: `php artisan key:generate`
-6. Terminal: `php artisan setup:foreverBC` this will run a migration and set the page builder starter page.
+6. Terminal: `php artisan setup:foreverBC` this will run a migration and setup the page builder starter page.
 7. Done.
 
 #### Bug Installation Fixes
