@@ -49,7 +49,7 @@ DB_PASSWORD=
 6. Terminal: `php artisan setup:foreverBC` this will run a migration and setup the page builder starter page.
 7. Done.
 
-### File Permission
+### File Permissions
 `sudo chmod -R 777 /var/www/html/try/storage/`
 
 `sudo chmod -R 777 /var/www/html/try/public/site/`
