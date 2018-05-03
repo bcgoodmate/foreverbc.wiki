@@ -32,6 +32,7 @@ Now you need to enable the configuration, make a symlink to the enabled sites:
 
 Last thing to do is restart nginx:
 
-service nginx restart
-You should now be able to check the website on your subdomain.
 `service nginx restart`
+
+You should now be able to check the website on your subdomain.
+
