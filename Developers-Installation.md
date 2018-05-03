@@ -51,6 +51,7 @@ DB_PASSWORD=
 
 ### File Permission
 `sudo chmod -R 777 /var/www/html/try/storage/`
+
 `sudo chmod -R 777 /var/www/html/try/public/site/`
 
 
