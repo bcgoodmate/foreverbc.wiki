@@ -28,7 +28,7 @@ root (your website file directory)
 server_name (your website domain)<^>
 Now you need to enable the configuration, make a symlink to the enabled sites:
 
-`ln -s /etc/sites-available/sub.test.com /etc/sites-enabled/sub.test.com`
+`ln -s /etc/nginx/sites-available/sub.test.com /etc/nginx/sites-enabled/sub.test.com`
 
 Last thing to do is restart nginx:
 
