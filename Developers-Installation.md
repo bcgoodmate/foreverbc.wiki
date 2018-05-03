@@ -49,6 +49,11 @@ DB_PASSWORD=
 6. Terminal: `php artisan setup:foreverBC` this will run a migration and setup the page builder starter page.
 7. Done.
 
+### File Permission
+sudo chmod -R 777 /var/www/html/try/storage/
+sudo chmod -R 777 /var/www/html/try/public/site/
+
+
 #### Bug Installation Fixes
 Issue: http://localhost/phpmyadmin mysqli_real_connect(): (HY000/1045): Access denied for user 'pma'@'localhost' (using password: NO)
 
