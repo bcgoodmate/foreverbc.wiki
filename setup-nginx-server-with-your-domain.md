@@ -34,3 +34,4 @@ Last thing to do is restart nginx:
 
 service nginx restart
 You should now be able to check the website on your subdomain.
+`service nginx restart`
