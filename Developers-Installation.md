@@ -31,6 +31,7 @@
 	ServerName dummy-host2.example.com
 </VirtualHost>
 ```
+3. Restart Apache
 
 ### Installation Guide
 1. Terminal: `composer install`
